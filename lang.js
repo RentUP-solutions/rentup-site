@@ -378,7 +378,7 @@
     'Am văzut destule apartamente închiriate prost ca să știu exact ce face diferența dintre un chiriaș care rămâne 3 ani și unul care pleacă în 6 luni.': 'I have seen enough poorly rented apartments to know exactly what makes the difference between a tenant who stays 3 years and one who leaves in 6 months.',
     'Avram Cătălina': 'Avram Cătălina',
     'Absolventă a Facultății de Arhitectură "Ion Mincu" din București, cu experiență construită lucrând cu numeroși proprietari care au ales să investească în apartamentele lor pentru a le crește valoarea și funcționalitatea.': 'Graduate of the "Ion Mincu" Faculty of Architecture in Bucharest, with experience built working with numerous property owners who chose to invest in their apartments to increase their value and functionality.',
-    'Abordarea mea este serioasă și orientată spre rezultate reale. Pun accent pe organizare, logică și soluții durabile, pe spații care nu doar arată bine, ci funcționează corect în timp.': 'My approach is serious and results-oriented. I emphasise organisation, logic, and durable solutions — spaces that not only look good but function correctly over time.',
+    'Eu mă ocup de partea practică: cum organizezi spațiul, ce materiale rezistă și ce trebuie să funcționeze și după câțiva ani de chirie.': 'I handle the practical side: how the space is organised, which materials last, and what has to keep working after a few years of tenants.',
     'Cunosc proprietari care au cheltuit 10.000€ pe renovare și după 2 ani totul arăta uzat. Nu materialele erau problema, erau alegerile.': 'I know property owners who spent €10,000 on renovation and after 2 years everything looked worn. The materials were not the problem — the choices were.',
 
     /* ── INDEX: Packages ── */
@@ -1297,7 +1297,7 @@
     'Din grupurile de proprietari români': 'From Romanian landlord groups',
     'Nu e ghinion.': "It's not bad luck.",
     'E lipsă de sistem.': "It's a lack of system.",
-    "Sute de proprietari spun același lucru: „E chestie de noroc.\" Nu e. Cele mai multe probleme cu chiriașii pot fi prevenite sau rezolvate rapid, dacă există un proces. Iată cum arată.": "Hundreds of landlords say the same thing: \"It's a matter of luck.\" It's not. Most tenant problems can be prevented or resolved quickly if there is a process. Here's what it looks like.",
+    "Sute de proprietari spun același lucru: „E chestie de noroc.\" Nu e. Cele mai multe probleme cu chiriașii pot fi prevenite sau rezolvate rapid, dacă există un proces, ca cel de mai jos.": "Hundreds of landlords say the same thing: \"It's a matter of luck.\" It's not. Most tenant problems can be prevented or resolved quickly if there is a process. Here's what it looks like.",
     'chiriași în medie': 'average tenants',
     'pe 5 ani, fără sistem': 'in 5 years, without a system',
     'costul estimat al': 'estimated cost of',

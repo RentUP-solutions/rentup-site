@@ -530,7 +530,7 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
 <div class="hero" id="main-content">
   <div class="hero-eyebrow"><div class="hero-dot"></div>Din grupurile de proprietari români</div>
   <h1 class="hero-h1">Nu e ghinion.<br><em>E lipsă de sistem.</em></h1>
-  <p class="hero-sub">Sute de proprietari spun același lucru: „E chestie de noroc." Nu e. Cele mai multe probleme cu chiriașii pot fi prevenite sau rezolvate rapid, dacă există un proces. Iată cum arată.</p>
+  <p class="hero-sub">Sute de proprietari spun același lucru: „E chestie de noroc." Nu e. Cele mai multe probleme cu chiriașii pot fi prevenite sau rezolvate rapid, dacă există un proces, ca cel de mai jos.</p>
 </div>
 
 <!-- COSTUL INACȚIUNII -->
@@ -538,7 +538,7 @@ body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none
   <div class="cost-inner">
     <div class="cost-tag"><div class="cost-dot"></div>Calculul pe care proprietarii îl ignoră</div>
     <h2 class="cost-h">Varianta „nu fac nimic"<br>nu costă <em>zero.</em></h2>
-    <p class="cost-sub">Proprietarii care nu au sistem rulează în medie 3–4 chiriași în 5 ani. Fiecare schimbare are un cost real, invizibil pe moment. Iată calculul.</p>
+    <p class="cost-sub">Proprietarii care nu au sistem rulează în medie 3–4 chiriași în 5 ani. Fiecare schimbare are un cost real, invizibil pe moment. Mai jos e calculul.</p>
     <div class="cost-grid">
       <div class="cost-card sr">
         <div class="cc-val">1,5–2 luni</div>
@@ -1089,7 +1089,7 @@ if(!localStorage.getItem('cookieConsent')){
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261115';
+    var s=document.createElement('script'); s.src='lang.js?v=20261129';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }

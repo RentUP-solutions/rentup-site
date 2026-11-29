@@ -183,7 +183,7 @@ try{ if(!localStorage.getItem('cookieConsent')){ document.getElementById('cookie
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 })();
 </script>
-<script>/* traducerea EN: lang.js se încarcă imediat dacă vizitatorul a ales engleza, altfel la primul click pe EN */(function(){var st=0,pend=false;function load(){if(st)return;st=1;var s=document.createElement("script");s.src="/lang.js?v=20261115";s.onload=function(){st=2;if(pend){pend=false;window.toggleLang()}};document.body.appendChild(s)}window.toggleLang=function(){pend=true;load()};var en=false;try{en=localStorage.getItem("ru-lang")==="en"}catch(e){}if(en)load()})();</script>
+<script>/* traducerea EN: lang.js se încarcă imediat dacă vizitatorul a ales engleza, altfel la primul click pe EN */(function(){var st=0,pend=false;function load(){if(st)return;st=1;var s=document.createElement("script");s.src="/lang.js?v=20261129";s.onload=function(){st=2;if(pend){pend=false;window.toggleLang()}};document.body.appendChild(s)}window.toggleLang=function(){pend=true;load()};var en=false;try{en=localStorage.getItem("ru-lang")==="en"}catch(e){}if(en)load()})();</script>
 <style id="ru-touch">/* Touch: hover-ul nu rămâne „lipit” după atingere; cât ții degetul apăsat, elementul arată ca la hover și se apasă ușor (în loc să se ridice). Pe dispozitivele cu mouse nu se schimbă nimic. */@media(hover:none){.e-btn:active{background:#1f1b16;box-shadow:0 10px 28px -10px rgba(45,40,32,.55);transform:scale(.97)}}</style>
 <script>/* iOS aplică stilul de apăsare doar dacă pagina ascultă atingerile */document.addEventListener("touchstart",function(){},{passive:true});</script>
 </body>

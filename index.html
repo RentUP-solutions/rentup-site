@@ -1587,7 +1587,7 @@ footer.ru-ft{background:linear-gradient(180deg,rgba(253,250,246,0) 0,#FDFAF6 45%
       </div>
       <article class="hb-card">
         <div class="hb-ba">
-          <img class="bef" src="images/strip/gal/portofoliu_7-b.webp" alt="2 camere Floreasca: înainte" width="600" height="800" loading="lazy" decoding="async">
+          <picture><source media="(min-width:901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img class="bef" src="images/strip/gal/portofoliu_7-b.webp" alt="2 camere Floreasca: înainte" width="600" height="800" fetchpriority="high"></picture>
           <img class="aft" src="images/strip/gal/portofoliu_7-a.webp" alt="2 camere Floreasca: după design RentUP" width="600" height="800" loading="lazy" decoding="async">
           <div class="hb-lg" aria-hidden="true"><span>Înainte</span><span>După RentUP</span></div>
         </div>
@@ -1775,7 +1775,7 @@ footer.ru-ft{background:linear-gradient(180deg,rgba(253,250,246,0) 0,#FDFAF6 45%
         <div class="tc-role">Co-fondator</div>
         <div class="tc-name">Avram Cătălina</div>
         <p class="tc-bio">Absolventă a Facultății de Arhitectură "Ion Mincu" din București, cu experiență construită lucrând cu numeroși proprietari care au ales să investească în apartamentele lor pentru a le crește valoarea și funcționalitatea.</p>
-        <p class="tc-bio" style="margin-top:10px">Abordarea mea este serioasă și orientată spre rezultate reale. Pun accent pe organizare, logică și soluții durabile, pe spații care nu doar arată bine, ci funcționează corect în timp.</p>
+        <p class="tc-bio" style="margin-top:10px">Eu mă ocup de partea practică: cum organizezi spațiul, ce materiale rezistă și ce trebuie să funcționeze și după câțiva ani de chirie.</p>
         <p class="tc-bio" style="margin-top:10px;font-style:italic;color:var(--brand)">Cunosc proprietari care au cheltuit 10.000€ pe renovare și după 2 ani totul arăta uzat. Nu materialele erau problema, erau alegerile.</p>
       </div>
     </div>
@@ -2291,7 +2291,7 @@ footer.ru-ft{background:linear-gradient(180deg,rgba(253,250,246,0) 0,#FDFAF6 45%
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261117b';
+    var s=document.createElement('script'); s.src='lang.js?v=20261129';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }
