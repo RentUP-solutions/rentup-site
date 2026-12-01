@@ -100,6 +100,7 @@
     'Predare documentată': 'Documented handover',
     'Proces verbal foto și inventar detaliat.': 'Photo handover report and detailed inventory.',
     'Descoperă Rental Kit': 'Discover Rental Kit',
+    'Cumpără Rental Kit': 'Buy the Rental Kit',
     '[ placeholder poză Rental Kit ]': '[ Rental Kit photo placeholder ]',
     'Cristiana încă lucrează la design în Photoshop. Până atunci, imaginează-ți ceva foarte frumos și foarte profesional.': 'Cristiana is still working on the design in Photoshop. Until then, imagine something very beautiful and very professional.',
     'Tot ce include Quick Win, plus:': 'Everything in Quick Win, plus:',
