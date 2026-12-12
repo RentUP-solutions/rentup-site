@@ -379,20 +379,20 @@ footer.ru-ft{background:linear-gradient(180deg,rgba(253,250,246,0) 0,#FDFAF6 45%
 .sv-list-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:22px 24px 10px}
 .sv-list-t{font-size:16px;font-weight:500;letter-spacing:-.01em;color:var(--text);display:flex;align-items:center;gap:10px}
 .sv-list-t svg{color:var(--brand)}
-.sv-list-x{font-size:12px;color:var(--light-ui)}
+.sv-list-x{font-size:12px;color:var(--muted)}
 .sv-tbl{font-variant-numeric:tabular-nums}
-.sv-tbl th{padding:12px 16px;font-size:11px;letter-spacing:.1em;color:var(--muted-ui);border-bottom:1px solid var(--border)}
+.sv-tbl th{padding:12px 16px;font-size:11px;letter-spacing:.1em;color:var(--muted);border-bottom:1px solid var(--border)}
 .sv-tbl th:first-child,.sv-tbl td:first-child{padding-left:24px}
 .sv-tbl th:last-child,.sv-tbl td:last-child{padding-right:24px}
 .sv-tbl td{padding:14px 16px;border-bottom:1px solid #F3EDE4}
-.sv-tbl td.col-nr{color:var(--light-ui);font-size:12px;font-weight:600}
+.sv-tbl td.col-nr{color:var(--muted);font-size:12px;font-weight:600}
 @media(hover:hover){.sv-tbl tbody tr:hover td{background:#FDFAF6}}
 .sv-tbl tr.sv-total-row td{background:var(--brand-light);border-top:0;font-size:15px}
 .sv-tbl tr.sv-total-row td.col-total{color:var(--brand)}
 .tbl-scroll-hint{border:0!important;box-shadow:0 2px 10px rgba(45,40,32,.12)}
 .cmp-tbl-wrap{background:#fff;border:0!important;border-radius:24px!important;box-shadow:0 24px 60px -34px rgba(45,40,32,.4),0 1px 2px rgba(45,40,32,.04)}
 .cmp-tbl thead tr{background:none}
-.cmp-tbl th{padding:20px 20px 14px;font-size:11px;letter-spacing:.1em;color:var(--muted-ui);border-bottom:1px solid var(--border)}
+.cmp-tbl th{padding:20px 20px 14px;font-size:11px;letter-spacing:.1em;color:var(--muted);border-bottom:1px solid var(--border)}
 .cmp-tbl th.col-ai,.cmp-tbl td.c-ai{border-left:0}
 .cmp-tbl th.col-ru{background:#F3DCC4;color:#A8622A;font-weight:600}
 .cmp-tbl td{padding:16px 20px;border-bottom:1px solid #F3EDE4;color:var(--text)}
@@ -1079,8 +1079,8 @@ document.addEventListener('contextmenu',function(e){
     errEl.style.display='none';
     var nume=this.querySelector('[name="Nume"]').value.trim();
     var email=this.querySelector('[name="email"]').value.trim();
-    if(!nume){errEl.textContent='Introdu numele tău.';errEl.style.display='block';return;}
-    if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){errEl.textContent='Introdu o adresă de email validă.';errEl.style.display='block';return;}
+    if(!nume){errEl.textContent=(window.ruTr||String)('Introdu numele tău.');errEl.style.display='block';return;}
+    if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){errEl.textContent=(window.ruTr||String)('Introdu o adresă de email validă.');errEl.style.display='block';return;}
     btn.disabled=true;btn.textContent='Se trimite...';
     fetch('https://formspree.io/f/moeaklab',{method:'POST',body:new FormData(this),headers:{'Accept':'application/json'}})
       .then(function(r){
@@ -1247,7 +1247,7 @@ if(localStorage.getItem('cookieConsent')){
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261211';
+    var s=document.createElement('script'); s.src='lang.js?v=20261213a';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }

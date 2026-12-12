@@ -1812,19 +1812,20 @@
     'de la 1.000 lei': 'from 1,000 lei',
     'Cumpără': 'Buy',
     'Încă nu ești sigur?': 'Not sure yet?',
-    'Începe cu cele două ghiduri gratuite.': 'Start with the two free guides.',
-    '„7 greșeli care îi costă bani pe proprietari” și „10 greșeli în contractul de închiriere”: ce spune legea, ce te costă și clauzele care te protejează. Ți le trimitem pe email, pe amândouă.': '“7 mistakes that cost landlords money” and “10 mistakes in the rental contract”: what the law says, what it costs you and the clauses that protect you. We\'ll email you both.',
+    'Începe cu ghidurile gratuite.': 'Start with the free guides.',
+    '„13 greșeli care te costă bani ca proprietar”: contractul, predarea cheilor și ce faci cât timp e închiriat. Plus „Chiria la ANAF, mai simplu decât crezi”: cum înregistrezi contractul și cum declari chiria, pas cu pas. Ți le trimitem pe email, pe amândouă.': '“13 mistakes that cost you money as a landlord”: the contract, the key handover and what you do while the flat is rented. Plus “Rent and ANAF, simpler than you think”: how to register the contract and how to declare the rent, step by step. We email you both.',
     'Adresa de email': 'Email address',
     'Trimite-mi ghidurile': 'Send me the guides',
     'Îți scriem doar despre închiriere. Te dezabonezi cu un clic. Detalii în': 'We only write to you about renting. Unsubscribe in one click. Details in our',
     '2 ghiduri gratuite · PDF': '2 free guides · PDF',
-    'Cele 17 greșeli care îi costă bani pe proprietari.': 'The 17 mistakes that cost landlords money.',
-    '7 greșeli care îi costă bani pe proprietari': '7 mistakes that cost landlords money',
-    ': ce spune legea și ce te costă': ': what the law says and what it costs you',
-    '10 greșeli în contract': '10 contract mistakes',
-    ', cu clauze-model și checklist înainte de semnare': ', with model clauses and a pre-signing checklist',
+    'Cele 13 greșeli care te costă bani ca proprietar. Și chiria la ANAF, mai simplu decât crezi.': 'The 13 mistakes that cost you money as a landlord. And rent and ANAF, simpler than you think.',
+    '13 greșeli care te costă bani ca proprietar': '13 mistakes that cost you money as a landlord',
+    ': ce spune legea și cât te costă fiecare': ': what the law says and what each one costs you',
+    'Chiria la ANAF, mai simplu decât crezi': 'Rent and ANAF, simpler than you think',
+    ': cum înregistrezi contractul și cum declari chiria, pas cu pas': ': how to register the contract and how to declare the rent, step by step',
     'Le primești imediat pe email, gratuit': 'You get them by email right away, for free',
     'Trimite-mi ghidurile acum': 'Send me the guides now',
+    'Începe cu ghidurile gratuite': 'Start with the free guides',
     'Fără spam. Te dezabonezi cu un clic.': 'No spam. Unsubscribe in one click.',
     'Înainte să cumperi.': 'Before you buy.',
     'Ce ne întreabă proprietarii despre Rental Kit.': 'What landlords ask us about the Rental Kit.',
@@ -2336,7 +2337,7 @@
     '„La ANAF îmi iau doar taxe.”': '“Registering with ANAF just gets me taxed.”',
     'Impozitul îl datorezi oricum. Înregistrarea e partea care lucrează pentru tine.': 'You owe the tax anyway. Registration is the part that works for you.',
     'Un contract înregistrat, dar scris prost, nu te ajută exact când ai nevoie de el.': 'A registered but badly written contract won\'t help you exactly when you need it.',
-    'contractul cu clauzele care contează și declarația unică explicată pas cu pas.': 'the contract with the clauses that matter and the tax return explained step by step.',
+    'contractul cu clauzele care contează și pașii ANAF, de la înregistrare la declarația anuală. Explicați pe larg, gratuit, în ghidul de mai jos.': 'the contract with the clauses that matter and the ANAF steps, from registration to the annual return. Explained in full, for free, in the guide below.',
     '„Schimb yala și gata.”': '“I\'ll just change the lock.”',
     'Așa ajungi tu cu dosar penal, nu el.': 'That\'s how you end up with a criminal case, not him.',
     'Când nu plătește, nervii te împing exact spre greșelile care îl ajută pe el.': 'When he doesn\'t pay, frustration pushes you towards exactly the mistakes that help him.',
@@ -2349,6 +2350,37 @@
     'Contractul înregistrat te ajută la chirie. La facturi și întreținere, nu automat.': 'A registered contract helps you with the rent. With bills and maintenance charges, not automatically.',
     'Chiriașul pleacă, facturile vin după el, iar dacă sunt pe numele tău, le plătești tu.': 'The tenant leaves, the bills arrive after him, and if they\'re in your name, you pay them.',
     'clauza pentru facturile de după plecare, anexa cu cine plătește ce la întreținere și actele de la final, cu dovada că utilitățile sunt achitate.': 'the clause for bills arriving after move-out, the annex on who pays what in the maintenance charges and the end-of-tenancy documents, with proof that the utilities are paid.',
+
+    /* ── Completări 12 dec 2026: FAQ, portofoliu, pop-up-uri, mesaje din formulare ── */
+    "Vizitele pe teren le facem în București și zona metropolitană. Pentru alte orașe, deplasarea se face contra cost. Contactează-ne pentru detalii. Proiectele de design le realizăm pentru orice locație din România și le livrăm digital, fără vizită.": "We make on-site visits in Bucharest and the metropolitan area. For other cities, travel is charged extra. Contact us for details. We create design projects for any location in Romania and deliver them digitally, with no visit.",
+    "Află exact cât profit poate genera apartamentul tău. Raport livrat în 72h: potențial chirie, estimare buget implementare, intervenții prioritizate, ROI estimat.": "Find out exactly how much profit your apartment can generate. Report delivered in 72h: rent potential, implementation budget estimate, prioritised interventions, estimated ROI.",
+    "Lasă emailul și îți scriem în 24h ce poze ne trebuie. Fără angajament.": "Leave your email and within 24h we will tell you which photos we need. No commitment.",
+    "București · Sector 6 · 55 mp": "Bucharest · Sector 6 · 55 sqm",
+    "suprafață": "floor area",
+    "Rezidențial": "Residential",
+    "430€/lună": "€430/month",
+    "450€/lună": "€450/month",
+    "Înainte de design,": "Before the design, the",
+    "pornește de la pozele tale și îți arată ce merită schimbat, cu ce buget și în cât timp îți recuperezi investiția. Apoi facem designul. După design, livrăm un sistem complet de administrare (": "starts from your photos and shows you what is worth changing, on what budget and how quickly you earn back the investment. Then we do the design. After the design, we deliver a complete management system (",
+    "Vizitele din pachete, da. Raportul și proiectele de design le facem oriunde în țară.": "The visits included in the packages, yes. We do the report and the design projects anywhere in the country.",
+    "Raportul de Rentabilitate îl facem pe baza pozelor, deci de oriunde. Vizitele din pachete și fotografiile profesionale le facem în București și zona metropolitană. Proiectele de design (plan, moodboard, randări, centralizatoare) le putem realiza pentru orice locație din România, livrăm digital.": "We do the Profitability Report from your photos, so from anywhere. The visits included in the packages and the professional photos are done in Bucharest and the metropolitan area. We can create design projects (plan, moodboard, renders, summary sheets) for any location in Romania and deliver them digitally.",
+    "Ne trimiți poze și în 72h primești un raport cu ROI estimat și recomandare. Fără vizită.": "You send us photos and within 72h you get a report with estimated ROI and a recommendation. No visit.",
+    "Ne trimiți poze din fiecare cameră, suprafața aproximativă și zona, iar noi evaluăm starea actuală, potențialul de chirie și ce ar trebui schimbat pentru a atrage profilul corect de chiriaș.": "You send us photos of each room, the approximate floor area and the neighbourhood, and we assess the current condition, the rent potential and what should change to attract the right kind of tenant.",
+    "Raportul livrat în 72h de la primirea pozelor include:": "The report, delivered within 72h of receiving the photos, includes:",
+    "Care e diferența dintre pachete?": "What is the difference between the packages?",
+    "Raportul de Rentabilitate (gratuit)": "Profitability Report (free)",
+    ": pe baza pozelor tale, fără vizită: evaluare, ROI estimat și recomandare de pachet. Dacă vrei să vezi apartamentul mobilat înainte să decizi,": ": based on your photos, no visit: assessment, estimated ROI and a package recommendation. If you want to see the apartment furnished before you decide,",
+    "costă 200€ și se scade din Quick Win sau Invest Premium.": "costs €200 and is deducted from Quick Win or Invest Premium.",
+    ": tot ce include Quick Win plus: randări complete per cameră, documentație mobilier custom, vizite până la finalizarea implementării, coordonare furnizori și agenți imobiliari. Noi coordonăm execuția.": ": everything in Quick Win plus: full renders for each room, custom furniture documentation, visits until implementation is complete, coordination of suppliers and real estate agents. We coordinate the execution.",
+    "Rezumat: Design de Interior = doar proiectul. Quick Win = rezultat rapid fără renovare, tu execuți. Invest Premium = investiție completă, noi executăm.": "In short: Interior Design = the project only. Quick Win = a fast result without renovation, you carry it out. Invest Premium = a complete investment, we carry it out.",
+    "Depinde de pachet: Quick Win 1–2 săptămâni (fără lucrări, doar mobilier și sistem); Design de Interior 2–3 săptămâni; Quick Win cu opțiunea extinsă 4–6 săptămâni; Invest Premium 8–12 săptămâni.": "It depends on the package: Quick Win 1–2 weeks (no works, just furniture and the system); Interior Design 2–3 weeks; Quick Win with the extended option 4–6 weeks; Invest Premium 8–12 weeks.",
+    "Rental Kit-ul vine inclus în Quick Win și Invest Premium. Poate fi achiziționat și separat dacă apartamentul tău e deja amenajat.": "The Rental Kit comes included in Quick Win and Invest Premium. It can also be bought separately if your apartment is already furnished.",
+    "Mulțumim! Trimiterea automată a ghidurilor se activează în curând.": "Thank you! Automatic sending of the guides is coming soon.",
+    "Introdu numele tău.": "Please enter your name.",
+    "Introdu o adresă de email validă.": "Please enter a valid email address.",
+    "pagina 2": "page 2",
+    "coperta": "cover",
+    "neplata": "non-payment"
   };
 
   /* Butoanele au săgeata ca SVG, nu ca text: aceeași traducere și pentru varianta fără „ →” */
@@ -2380,6 +2412,101 @@
   if (!('sau înapoi acasă' in T)) T['sau înapoi acasă'] = 'or back home';
   if (!('Du-mă înapoi acasă' in T)) T['Du-mă înapoi acasă'] = 'Take me back home';
   if (!('Eroare 404: pagina nu a fost găsită' in T)) T['Eroare 404: pagina nu a fost găsită'] = 'Error 404: page not found';
+  /* ─── Texte alternative (alt) și etichete aria (12 dec 2026) ─────────── */
+  var A = {
+    "Arată apartamentele după RentUP": "Show the apartments after RentUP",
+    "Arată anunțul după RentUP": "Show the listing after RentUP",
+    "Arată proiectele după RentUP": "Show the projects after RentUP",
+    "Arată rezultatele după RentUP": "Show the results after RentUP",
+    "Proiecte din portofoliu, înainte și după": "Portfolio projects, before and after",
+    "Câte luni a stat gol apartamentul, în total": "How many months the apartment stood empty, in total",
+    "Chiria actuală": "Current rent",
+    "Vezi paginile din Rental Kit": "See pages from the Rental Kit",
+    "Studii de caz și testimoniale": "Case studies and testimonials",
+    "Studii de caz": "Case studies",
+    "Cum e calculat": "How it is calculated",
+    "Ultimele carusele RentUP de pe Instagram": "Latest RentUP carousels on Instagram",
+    "ANPC: Soluționarea alternativă a litigiilor (detalii)": "ANPC: Alternative dispute resolution (details)",
+    "Raport de Rentabilitate gratuit": "Free Profitability Report",
+    "Pagină din Rental Kit": "Page from the Rental Kit",
+    "Primești Raportul pe email": "Get the Report by email",
+    "Filtrează proiectele": "Filter projects",
+    "Înainte sau după": "Before or after",
+    "Poza anterioară": "Previous photo",
+    "Poza următoare": "Next photo",
+    "Rezultatele apartamentelor de închiriat": "Results of the rental apartments",
+    "Caută o întrebare": "Search for a question",
+    "Situații": "Situations",
+    "Mărește pagina din Rental Kit": "Enlarge the Rental Kit page",
+    "Ce scriu proprietarii și chiriașii pe grupuri": "What landlords and tenants write in groups",
+    "Paginile următoare": "Next pages",
+    "Pagina anterioară": "Previous page",
+    "Pagina următoare": "Next page",
+    "Avram Cătălina, Co-fondator RentUP": "Avram Cătălina, RentUP co-founder",
+    "Pagină din ghidul proprietarului: pașii la neplata chiriei": "Page from the landlord's guide: the steps when rent goes unpaid",
+    "Pagină din ghidul proprietarului: neplata utilităților și pașii la neplata chiriei": "Page from the landlord's guide: unpaid utilities and the steps when rent goes unpaid",
+    "Cea mai ieftină de rezolvat, dar și cea mai mare problemă la chirii, este depozitarea.": "The cheapest to fix, yet the biggest problem in rentals, is storage.",
+    "8 secunde. Atât durează să pierzi un chiriaș bun.": "8 seconds. That's how long it takes to lose a good tenant.",
+    "Carusel RentUP despre designul pentru chirii": "RentUP carousel about design for rentals",
+    "Carusel RentUP despre designul de interior pentru chirii": "RentUP carousel about interior design for rentals",
+    "O lună fără chiriaș: bani pe care nu îi mai recuperezi niciodată": "A month without a tenant: money you never get back",
+    "De ce chiriașii au grijă de unele apartamente și distrug altele?": "Why do tenants look after some apartments and wreck others?",
+    "Cu cât ceri mai mult, cu atât ai mai puțin din ce alege.": "The more you ask for, the fewer tenants you have to choose from.",
+    "Cum ajungi la chiriașul potrivit, indiferent de unde începi": "How to reach the right tenant, wherever you start",
+    "Apartamentul tău nu stă gol din cauza pieței": "Your apartment isn't empty because of the market",
+    "Rental Kit. Sistemul din spatele chiriei stabile.": "Rental Kit. The system behind a steady rent.",
+    "După intervenția noastră, chiriaș în doar 5 zile": "After our work, a tenant in just 5 days",
+    "Apartament premium RentUP": "RentUP premium apartment",
+    "Proiect RentUP după optimizare": "RentUP project after optimisation",
+    "Plafonieră LED VIRRMO": "VIRRMO LED ceiling light",
+    "Oglindă HOVET": "HOVET mirror",
+    "Tablou RODALM": "RODALM frame",
+    "Cărucior JARLASA": "JARLASA trolley",
+    "Perne decorative": "Decorative cushions",
+    "Masă de cafea": "Coffee table",
+    "Coperta contractului de închiriere din Rental Kit": "Cover of the lease contract in the Rental Kit",
+    "Pagina din ghid despre autentificarea la notar și titlul executoriu": "Guide page about notarisation and the enforceable title",
+    "Pagina din ghid cu neplata utilităților și pașii la neplata chiriei": "Guide page on unpaid utilities and the steps when rent goes unpaid",
+    "Ghidul gratuit 13 greșeli care te costă bani ca proprietar: pagina 2, previzualizare": "Free guide 13 mistakes that cost you money as a landlord: page 2, preview",
+    "Ghidul gratuit Chiria la ANAF, mai simplu decât crezi: pagina 2, previzualizare": "Free guide Rent and ANAF, simpler than you think: page 2, preview",
+    "Ghidul gratuit 13 greșeli care te costă bani ca proprietar: coperta": "Free guide 13 mistakes that cost you money as a landlord: cover",
+    "Ghidul gratuit Chiria la ANAF, mai simplu decât crezi: coperta": "Free guide Rent and ANAF, simpler than you think: cover"
+  };
+  /* titlurile paginilor (tab-ul browserului) */
+  var TITLES = {
+    "RentUP: Pregătim apartamente de închiriat, de la amenajare la chei": "RentUP: We get apartments ready to rent, from fit-out to keys",
+    "Raport de Rentabilitate Apartament Gratuit: Evaluare și ROI | RentUP": "Free Apartment Profitability Report: Assessment and ROI | RentUP",
+    "Portofoliu Proiecte: Before & After Apartamente Închiriate | RentUP": "Project Portfolio: Before & After Rental Apartments | RentUP",
+    "Întrebări Frecvente despre Închiriere și Design Interior | RentUP": "FAQ about Renting and Interior Design | RentUP",
+    "Pagina nu a fost găsită | RentUP": "Page not found | RentUP",
+    "RentUP · Optimizarea închirierii · Investitori": "RentUP · Rental optimisation · Investors",
+    "Staging Virtual Apartament: Randări + Plan de Achiziții | RentUP București": "Virtual Apartment Staging: Renders + Shopping Plan | RentUP Bucharest",
+    "Realitatea chiriei în România: Probleme frecvente și soluții | RentUP": "The reality of renting in Romania: Common problems and solutions | RentUP",
+    "Rental Kit — contract, anexe și ghid pentru proprietari | RentUP": "Rental Kit — contract, annexes and a guide for landlords | RentUP",
+    "Termeni și Condiții | RentUP": "Terms & Conditions | RentUP",
+    "Politică de Confidențialitate | RentUP": "Privacy Policy | RentUP",
+    "Simulator Mobilare Apartament: Estimare Cost și ROI | RentUP": "Apartment Furnishing Simulator: Cost and ROI Estimate | RentUP"
+  };
+  var titleOrig = null;
+  var PLACES = [[/^Garsonieră /, 'Studio '], [/^2 camere /, '2-room '], [/^Dormitor Matrimonial$/, 'Master bedroom'], [/^Apartament Aviației$/, 'Aviației apartment']];
+  function place(x) { for (var i = 0; i < PLACES.length; i++) if (PLACES[i][0].test(x)) return x.replace(PLACES[i][0], PLACES[i][1]); return x; }
+  /* traduce un text întreg; dacă nu e în dicționar, încearcă tiparele și bucățile despărțite de „ · ” */
+  function tr(x) {
+    if (x == null) return x;
+    var t = String(x).trim(), m;
+    if (!t) return x;
+    if (t in T) return T[t];
+    if (t in A) return A[t];
+    if ((m = t.match(/^Mărește: (.+)$/))) return 'Enlarge: ' + tr(m[1]);
+    if ((m = t.match(/^(.+?): (înainte|după design RentUP)(?:, poza (\d+))?$/))) return place(m[1]) + ': ' + (m[2] === 'înainte' ? 'before' : 'after RentUP design') + (m[3] ? ', photo ' + m[3] : '');
+    if ((m = t.match(/^(.+?), design interior RentUP$/))) return place(m[1]) + ', RentUP interior design';
+    if ((m = t.match(/^(.+?) după optimizare RentUP$/))) return place(m[1]) + ' after RentUP optimisation';
+    if ((m = t.match(/^(.+?), previzualizare din Rental Kit$/))) return tr(m[1]) + ', Rental Kit preview';
+    if ((m = t.match(/^(\d\d) (.+)$/)) && (m[2] in T)) return m[1] + ' ' + T[m[2]];
+    if (t.indexOf(' · ') > -1) return t.split(' · ').map(function (p) { return (p in T) ? T[p] : (p in A ? A[p] : p); }).join(' · ');
+    return x;
+  }
+
   /* ─── Engine ─────────────────────────────────────────────────────────── */
   var LANG_KEY = 'ru-lang';
   var lang = localStorage.getItem(LANG_KEY) || 'ro';
@@ -2444,11 +2571,13 @@
       'Emailul tău':   'Your email',
       'Număr de telefon (opțional)': 'Phone number (optional)',
       'adresa@ta.ro':  'your@email.com',
+      'Adresa de email': 'Email address',
+      'adresa ta de email': 'your email address',
     };
     document.querySelectorAll('[placeholder]').forEach(function (el) {
       if (!el._ruPlaceholderOrig) el._ruPlaceholderOrig = el.placeholder;
       el.placeholder = lang === 'en'
-        ? (placeholders[el._ruPlaceholderOrig] || el._ruPlaceholderOrig)
+        ? (placeholders[el._ruPlaceholderOrig] || tr(el._ruPlaceholderOrig))
         : el._ruPlaceholderOrig;
     });
 
@@ -2467,8 +2596,19 @@
     document.querySelectorAll('[aria-label]').forEach(function (el) {
       if (!el._ruAriaOrig) el._ruAriaOrig = el.getAttribute('aria-label');
       el.setAttribute('aria-label', lang === 'en'
-        ? (ariaLabels[el._ruAriaOrig] || el._ruAriaOrig)
+        ? (ariaLabels[el._ruAriaOrig] || tr(el._ruAriaOrig))
         : el._ruAriaOrig);
+    });
+
+    /* ── titlul paginii ── */
+    if (titleOrig === null) titleOrig = document.title;
+    document.title = lang === 'en' ? (TITLES[titleOrig] || titleOrig) : titleOrig;
+
+    /* ── alt pe imagini ── */
+    document.querySelectorAll('img[alt]').forEach(function (el) {
+      if (el._ruAltOrig === undefined) el._ruAltOrig = el.getAttribute('alt');
+      if (!el._ruAltOrig) return;
+      el.setAttribute('alt', lang === 'en' ? tr(el._ruAltOrig) : el._ruAltOrig);
     });
 
     /* ── data-pre / data-suf on count-anim elements ── */
@@ -2558,6 +2698,10 @@
   }
 
   /* ─── Public toggle ──────────────────────────────────────────────────── */
+  /* pentru textele scrise din scripturile paginilor (mesaje, legende din galerie) */
+  window.ruTr = function (x) { return lang === 'en' ? tr(x) : x; };
+  window.ruRelang = function () { if (lang === 'en') applyTranslation('en'); };
+
   window.toggleLang = function () {
     if (!collected) collectNodes(document.body);
     applyTranslation(lang === 'ro' ? 'en' : 'ro');

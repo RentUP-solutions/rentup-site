@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+# Ghidurile gratuite se trimit pe email: nu le indexăm
+Disallow: /ghiduri/
 
 # AI search & user-requested fetches: allowed (site can be cited in AI answers)
 User-agent: OAI-SearchBot

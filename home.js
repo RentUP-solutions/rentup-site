@@ -627,8 +627,9 @@ window.animateCalcDiff=(function(){
 ;
 setTimeout(function(){
 (function(){
-  // Desktop only — excludem mobilul (sub 768px) pentru a evita penalizarea Google interstitials
-  if(window.innerWidth < 768) return;
+  // 12 dec 2026: apare pe toate ecranele, cu fundal blurat, dar NU devreme (ghidul Google despre interstițiale):
+  // când omul ajunge la „Cum funcționează” (#process), după ce a văzut portofoliul, calculatorul și „Despre noi”,
+  // și a stat cel puțin 30 s pe pagină. Dacă nu derulează până acolo: la 60 s. Pe calculator și la ieșire (mouse sus).
 
   var KEY = 'ru_exit_v1';
   var COOLDOWN_CVT = 14;
@@ -662,8 +663,18 @@ setTimeout(function(){
   setTimeout(function(){ exitReady = true; }, 10000);
   document.addEventListener('mouseleave', function(e){ if(exitReady && e.clientY <= 15) show(); });
 
-  // Trigger 2: timp — 15s indiferent de scroll
-  setTimeout(function(){ show(); }, 15000);
+  // Trigger 2: a ajuns la „Cum funcționează” (minim 30 s pe pagină; scriptul pornește la 5 s)
+  var proc = document.getElementById('process');
+  if(proc && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      if(!es[0].isIntersecting) return; io.disconnect();
+      var left = 30000 - (Date.now() - startTime) - 5000;
+      setTimeout(show, Math.max(1500, left));
+    }, {threshold:0.25});
+    io.observe(proc);
+  }
+  // Trigger 3: rezervă — 60 s pe pagină
+  setTimeout(show, 55000);
 
   // Marchează conversia la click pe WhatsApp/email/social — exclude vizitatorii deja convertiți
   document.addEventListener('click', function(e){

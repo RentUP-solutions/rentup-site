@@ -349,7 +349,7 @@ button,a{touch-action:manipulation}
 /* 05–07: o singură bandă continuă, acoperă complet rândurile, fade ușor stânga/dreapta */
 .ah-sec li.hi{position:relative;isolation:isolate}
 .ah-sec li.hi::before{content:"";position:absolute;inset:0 -8px;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(199,121,54,.03),rgba(199,121,54,.1) 14%,rgba(199,121,54,.1) 62%,rgba(199,121,54,.02))}
-.ah-foot{font-size:12px;color:var(--light-ui);margin-top:4px}
+.ah-foot{font-size:12px;color:var(--muted);margin-top:4px}
 @media(max-width:960px){.ah-wrap{grid-template-columns:minmax(0,1fr);gap:40px}.ah-doc{max-width:520px}}
 @media(max-width:600px){.ah-doc{padding:20px 16px 14px;box-shadow:5px -5px 0 -1px #fff,5px -5px 0 0 rgba(45,40,32,.08),0 24px 50px -24px rgba(45,40,32,.4);margin-right:5px}.ah-sec li{font-size:13px}.ah-dt{font-size:17px}}
 </style>
@@ -788,6 +788,17 @@ body:has(#ru-slide.ru-vis) .wa-float,body:has(#ru-slide.ru-vis) #btt{opacity:0;p
 /* pe telefon fereastra ocupă mult din ecran: pagina din spate se întunecă și se blurează foarte puțin (ca la meniu) */
 #ru-slide-bg{display:none}
 @media(max-width:520px){#ru-slide-bg{display:block;position:fixed;inset:0;z-index:993;background:rgba(45,40,32,.22);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity 360ms ease,visibility 0s linear 360ms}body:has(#ru-slide.ru-vis) #ru-slide-bg{opacity:1;visibility:visible;transition:opacity 360ms ease}}
+/* 12 dec 2026: pe tabletă și pe calculator (peste 520 px) fereastra apare în centru, cu fundal blurat și întunecat ca pe homepage,
+   și tremură scurt când apare („am apărut”). Pe telefon rămâne cardul de jos. */
+/* scuturare scurtă, cu pivotul în centrul ferestrei: se leagănă ușor stânga-dreapta și se liniștește lin */
+@keyframes ruShake{0%{transform:translate(-50%,-50%) rotate(0deg) scale(1)}16%{transform:translate(-50%,-50%) rotate(-1.1deg) scale(1.012)}36%{transform:translate(-50%,-50%) rotate(.75deg) scale(1.008)}56%{transform:translate(-50%,-50%) rotate(-.4deg) scale(1.004)}76%{transform:translate(-50%,-50%) rotate(.15deg) scale(1)}100%{transform:translate(-50%,-50%) rotate(0deg) scale(1)}}
+@media(min-width:521px){
+#ru-slide-bg{display:block;position:fixed;inset:0;z-index:993;background:rgba(45,40,32,.32);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity 360ms ease,visibility 0s linear 360ms}
+body:has(#ru-slide.ru-vis) #ru-slide-bg{opacity:1;visibility:visible;transition:opacity 360ms ease}
+#ru-slide{top:50%;left:50%;right:auto;bottom:auto;width:460px;max-width:calc(100vw - 48px);padding:32px 30px 24px;box-shadow:0 24px 64px rgba(45,40,32,.2);transform:translate(-50%,-46%) scale(.97)}
+#ru-slide.ru-vis{transform:translate(-50%,-50%);animation:ruShake .55s .38s ease-in-out}
+}
+@media(prefers-reduced-motion:reduce){#ru-slide.ru-vis{animation:none}}
 </style>
 
 <div id="ru-slide-bg" aria-hidden="true" onclick="RuSlide.dismiss(true)"></div>
@@ -934,7 +945,7 @@ body:has(#ru-slide.ru-vis) .wa-float,body:has(#ru-slide.ru-vis) #btt{opacity:0;p
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261211';
+    var s=document.createElement('script'); s.src='lang.js?v=20261213a';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }

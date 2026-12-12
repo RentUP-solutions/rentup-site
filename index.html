@@ -1421,7 +1421,7 @@ footer.ru-ft{background:linear-gradient(180deg,rgba(253,250,246,0) 0,#FDFAF6 45%
 .hbd-sw>.a{opacity:0;transform:translateY(8px);filter:blur(4px)}
 #hero.on .hbd-sw>.b{opacity:0;transform:translateY(-8px);filter:blur(4px)}
 #hero.on .hbd-sw>.a{opacity:1;transform:none;filter:none;transition-delay:200ms}
-.hbd-foot{margin-top:auto;font-size:11px;color:#B8AFA4}
+.hbd-foot{margin-top:auto;font-size:11px;color:#776B60}
 .hbd-sec,.hbd-nl{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-direction:column;gap:3px}
 .hbd-sec li{display:grid;grid-template-columns:15px 1fr auto;align-items:center;gap:5px;font-size:10.5px;white-space:nowrap;color:var(--text);border-bottom:1px solid var(--border);padding-bottom:4px}
 .hbd-sec li span,.hbd-nl li span{font-size:9.5px;font-weight:600;color:var(--brand)}
@@ -2252,6 +2252,10 @@ html.rk-lb-open .wa-float,html.rk-lb-open #btt{opacity:0!important;pointer-event
 #ru-exit-ov.ru-vis{opacity:1;pointer-events:auto}
 #ru-exit{position:fixed;top:50%;left:50%;transform:translate(-50%,-54%) scale(0.96);width:520px;max-width:calc(100vw - 32px);background:#FDFAF6;border-radius:16px;padding:36px 32px 28px;z-index:var(--z-exit);opacity:0;pointer-events:none;transition:transform 380ms var(--ease-out),opacity 300ms ease}
 #ru-exit.ru-vis{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto}
+/* 12 dec 2026: pe tabletă și calculator fereastra tremură scurt când apare */
+/* scuturare scurtă, cu pivotul în centrul ferestrei: se leagănă ușor stânga-dreapta și se liniștește lin */
+@keyframes ruShake{0%{transform:translate(-50%,-50%) rotate(0deg) scale(1)}16%{transform:translate(-50%,-50%) rotate(-1.1deg) scale(1.012)}36%{transform:translate(-50%,-50%) rotate(.75deg) scale(1.008)}56%{transform:translate(-50%,-50%) rotate(-.4deg) scale(1.004)}76%{transform:translate(-50%,-50%) rotate(.15deg) scale(1)}100%{transform:translate(-50%,-50%) rotate(0deg) scale(1)}}
+@media(min-width:768px) and (prefers-reduced-motion:no-preference){#ru-exit.ru-vis{animation:ruShake .55s .36s ease-in-out}}
 #ru-exit .rec{position:absolute;top:14px;right:16px;background:none;border:none;cursor:pointer;font-size:22px;color:var(--muted);line-height:1;padding:6px;font-family:'General Sans',sans-serif}
 #ru-exit .ret{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#C77936;margin-bottom:12px}
 #ru-exit .reh{font-size:21px;font-weight:300;color:#2D2820;letter-spacing:-.02em;line-height:1.28;margin-bottom:10px}
@@ -2279,6 +2283,11 @@ html.rk-lb-open .wa-float,html.rk-lb-open #btt{opacity:0!important;pointer-event
 #ru-exit .reb:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
 #ru-exit .reb:active{transform:scale(.97);transition-duration:80ms}
 #ru-exit .ren{font-size:8.5px;line-height:1.45;text-align:center;margin-top:16px}
+/* 12 dec 2026, telefon: fereastra stă la marginea de jos (ca pe pagina Raportului), fundalul rămâne blurat */
+@media(max-width:767px){
+#ru-exit{top:auto;bottom:max(12px,env(safe-area-inset-bottom));width:calc(100vw - 24px);max-width:none;max-height:calc(100dvh - 96px);overflow:auto;transform:translate(-50%,48px);padding:28px 24px 20px}
+#ru-exit.ru-vis{transform:translate(-50%,0)}
+}
 </style>
 
 <div id="ru-exit-ov" onclick="RuExit.dismiss(false)"></div>
@@ -2324,7 +2333,7 @@ html.rk-lb-open .wa-float,html.rk-lb-open #btt{opacity:0!important;pointer-event
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close()});
 })();
 </script>
-<script src="home.js?v=20261117" defer></script>
+<script src="home.js?v=20261212b" defer></script>
 <script src="rot.js" defer></script>
 <!-- Ce nu e necesar la prima afișare pornește la prima interacțiune (scroll/atingere/click)
      sau la 2s după load: lang.js (traducerea EN, ~60 KB), pozele din banda de portofoliu,
@@ -2346,7 +2355,7 @@ html.rk-lb-open .wa-float,html.rk-lb-open #btt{opacity:0!important;pointer-event
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261211';
+    var s=document.createElement('script'); s.src='lang.js?v=20261213a';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }

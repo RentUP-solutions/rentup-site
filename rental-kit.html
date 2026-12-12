@@ -664,7 +664,9 @@ body{overflow-x:clip}
 /* ce primești: pe calculator, paginile mari cât să se citească */
 .k-strip figure{flex:0 0 min(600px,44vw)}
 /* imaginile care ieșeau uriașe (regula .paper le punea la 100%) */
-.kitp .k-fan img{width:68%}
+.kitp .k-fan img{width:68%;cursor:zoom-in;border-radius:4px;box-shadow:0 0 0 1px rgba(45,40,32,.08),0 2px 4px rgba(45,40,32,.08),0 30px 56px -20px rgba(45,40,32,.5)}
+.kitp .k-fan::before{content:"";position:absolute;inset:-8% -14%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(199,121,54,.16),rgba(199,121,54,.06) 60%,transparent)}
+.kitp .k-fan{isolation:isolate}
 .kitp .k-heromob img{width:70%}
 /* butonul din fereastra cu ghidurile: ca pe Raportul de Rentabilitate */
 .k-pop .kbtn{display:block;width:100%;margin-top:6px;font:500 14px 'General Sans',sans-serif;letter-spacing:normal;text-transform:none;background:var(--brand,#C77936);color:#FDFAF6;border:none;border-radius:100px;padding:14px 28px;min-height:0;cursor:pointer;-webkit-appearance:none;appearance:none;transition:background 180ms var(--ease-out),transform 150ms var(--ease-out)}
@@ -795,7 +797,7 @@ body{overflow-x:clip}
 .k-lb-one .k-lb-bar{display:none}
 .k-lb-one .k-lb-nav{visibility:visible}
 /* cât e deschisă pagina mărită, butoanele plutitoare (WhatsApp, sus) nu se mai văd */
-html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:none!important}
+html.k-lb-open .wa-float,html.k-lb-open #btt,html.k-lb-open .k-buybar,html.k-pop-open .k-buybar,html.k-pop-open .wa-float,html.k-pop-open #btt{opacity:0!important;pointer-events:none!important}
 @media(max-width:640px){
 .k-lb{padding:56px 10px 22px;gap:12px}
 .k-lb-f{padding-bottom:0}
@@ -1120,11 +1122,55 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
 .k-fl-col>span{display:block;transition:transform 900ms var(--fio)}
 .k-plan.k-go .k-fl-col>span{transform:translateY(-50%)}
 .k-fl-unit{font-size:.42em;letter-spacing:0;margin-left:.22em;opacity:.8}
-.k-fl-eur{margin-top:8px;font-size:14px;color:#9A8E82}
+.k-fl-eur{margin-top:8px;font-size:14px;color:#776B60}
 .k-plan-full .k-fl-eur{color:rgba(253,250,246,.75)}
+.kitp #preturi.k-fl{z-index:1}
 .kitp .k-fl .k-plan-note{color:rgba(253,250,246,.65);max-width:640px;margin:32px auto 0;line-height:1.6}
 .kitp .k-fl .k-plan-note b{color:var(--cr)}
 .kitp .k-fl .k-plan-note a{color:var(--cr);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(253,250,246,.4)}
+/* 12 dec: „Încă nu ești sigur?” din prețuri, deschide fereastra cu ghidurile */
+.kitp .k-fl .k-free{display:flex;align-items:center;gap:14px;width:max-content;max-width:100%;margin:36px auto 0;padding:10px 22px 10px 14px;border-radius:100px;background:rgba(253,250,246,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.08);color:var(--cr,#FDFAF6);font-size:15px;line-height:1.35;text-decoration:none;text-align:left;transition:background-color 400ms ease}
+.k-free-img{position:relative;flex:none;width:46px;height:40px}
+.k-free-img img{position:absolute;top:2px;width:26px;height:auto;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.2),0 6px 12px -4px rgba(0,0,0,.45)}
+.k-free-img img:first-child{left:16px;transform:rotate(7deg)}
+.k-free-img img:last-child{left:2px;transform:rotate(-5deg)}
+.k-free-t>span{color:rgba(253,250,246,.65)}
+.k-free-t b{font-weight:500}
+.k-free-a{flex:none;color:#E9A56B;transition:transform 400ms ease}
+@media(hover:hover){.kitp .k-fl .k-free:hover{background:rgba(253,250,246,.14)}.k-free:hover .k-free-a{transform:translateX(3px)}}
+@media(hover:none){.kitp .k-fl .k-free:active{background:rgba(253,250,246,.14);transform:scale(.97)}}
+.kitp .k-fl .k-free:focus-visible{outline:2px solid #C77936;outline-offset:3px}
+@media(max-width:640px){.kitp .k-fl .k-free{flex-direction:column;gap:10px;width:100%;margin-top:28px;padding:22px 20px 20px;border-radius:20px;font-size:15px;text-align:center}.k-free-t>span{display:block;margin-bottom:2px}.k-free-t b::after{content:" →";color:#E9A56B}.k-free-a{display:none}}
+/* fereastra cu ghidurile, pe telefon: o coloană, paginile sus ca o bandă */
+@media(max-width:640px){
+.k-pop{grid-template-columns:minmax(0,1fr);width:auto;max-width:calc(100% - 24px)}
+.k-popart{min-height:0;height:150px;border-radius:20px 20px 0 0;overflow:hidden}
+.k-popart img{width:34%}
+.k-popart img:nth-child(1){left:32%!important}
+.k-popart img:nth-child(2){left:25%!important}
+.k-popart img:nth-child(3){left:16%!important}
+.k-popbody{padding:24px 22px 20px}
+.k-pop h3{font-size:22px;margin-top:8px}
+.k-pop ul{margin:14px 0 18px;font-size:13.5px}
+}
+/* 12 dec: pe telefon și pe tableta ținută vertical, fereastra stă la marginea de jos (fundalul rămâne blurat) */
+@keyframes kpopup{from{transform:translate(-50%,48px);opacity:0}to{transform:translateX(-50%);opacity:1}}
+@media(max-width:640px),(max-width:1100px) and (orientation:portrait){
+.k-pop{top:auto;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);max-height:calc(100% - 96px);animation:kpopup .45s cubic-bezier(.2,.8,.2,1)}
+}
+@media(max-width:640px){.k-pop{left:50%;right:auto;width:calc(100% - 24px);max-width:none}}
+/* 12 dec: pe tabletă și calculator foile stau pe mijlocul coloanei (pe verticală), nu sus */
+@media(min-width:641px){
+.k-popart img:nth-child(1){top:calc(50% - 159px)!important}
+.k-popart img:nth-child(2){top:calc(50% - 145px)!important}
+.k-popart img:nth-child(3){top:calc(50% - 131px)!important}
+}
+/* 12 dec: fereastra centrată (tabletă orizontal și calculator) tremură scurt când apare. Nu și pe telefon / tabletă vertical, unde stă jos pe toată lățimea */
+/* scuturare scurtă, cu pivotul în centrul ferestrei: se leagănă ușor stânga-dreapta și se liniștește lin */
+@keyframes ruShake{0%{transform:translate(-50%,-50%) rotate(0deg) scale(1)}16%{transform:translate(-50%,-50%) rotate(-1.1deg) scale(1.012)}36%{transform:translate(-50%,-50%) rotate(.75deg) scale(1.008)}56%{transform:translate(-50%,-50%) rotate(-.4deg) scale(1.004)}76%{transform:translate(-50%,-50%) rotate(.15deg) scale(1)}100%{transform:translate(-50%,-50%) rotate(0deg) scale(1)}}
+@media (min-width:641px) and (orientation:landscape) and (prefers-reduced-motion:no-preference),(min-width:1101px) and (prefers-reduced-motion:no-preference){
+.k-pop{animation:kpopin .4s cubic-bezier(.2,.8,.2,1),ruShake .55s .36s ease-in-out}
+}
 @media(max-width:760px){.kitp .k-fl{padding-bottom:64px}.k-fl-live{margin-top:48px}.k-fl-cells{grid-template-columns:repeat(25,1fr)}.k-fl-cells i{height:16px}.k-fl-mtop{flex-direction:column;align-items:center;gap:4px}}
 @media(prefers-reduced-motion:reduce){.k-fl-tick-in,.k-fl-live b::after,.k-fl-cells i.next{animation:none!important}.k-fl-band{clip-path:none!important}.k-fl *{transition:none!important}}
 /* 11 dec: mituri (varianta B ca design, conținutul din A) */
@@ -1132,7 +1178,7 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
 .k-my-sub{text-align:center;max-width:560px;margin:16px auto 0;font-size:16px;line-height:1.55;color:var(--muted)}
 .k-mygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:48px}
 .k-my{display:flex;flex-direction:column;padding:28px 26px;border-radius:20px;background:#FDFAF6;box-shadow:0 2px 24px rgba(45,40,32,.07)}
-.k-my-m{margin:0;font-size:15px;font-style:italic;color:#9A8E82}
+.k-my-m{margin:0;font-size:15px;font-style:italic;color:#776B60}
 .k-my-t{margin:8px 0 0;font-size:22px;font-weight:500;letter-spacing:-.02em;line-height:1.2;color:#2D2820}
 .k-my-c{margin:16px 0 0;font-size:15px;line-height:1.55;color:#4A4038}
 .k-my-k{margin:14px 0 0;font-size:15px;line-height:1.55;color:#4A4038}
@@ -1224,7 +1270,7 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
   <div class="k-mygrid">
     <article class="k-my"><p class="k-my-m">„Dacă nu plătește, banii sunt pierduți.”</p><p class="k-my-t">Nu sunt. Există o cale să-i recuperezi fără proces.</p><p class="k-my-c">Merge doar dacă contractul e scris și înregistrat corect, iar scrisorile pleacă la timp, în ordinea bună. O zi ratată și o iei de la capăt.</p><p class="k-my-k"><b>În kit:</b> contractul care îți deschide calea asta, scrisorile gata de trimis și calendarul pe zile.</p></article>
     <article class="k-my"><p class="k-my-m">„Ca să-l scot, mă judec ani de zile.”</p><p class="k-my-t">Nu mereu. În multe cazuri se poate fără proces.</p><p class="k-my-c">Diferența dintre câteva luni și câțiva ani stă în ce ai semnat la început și în ce trimiți la momentul potrivit. Iarna, de regulă, nu se evacuează.</p><p class="k-my-k"><b>În kit:</b> contractul validat de avocată, scrisoarea pentru sfârșitul contractului cu ziua în care o trimiți și pașii dacă tot nu pleacă.</p></article>
-    <article class="k-my"><p class="k-my-m">„La ANAF îmi iau doar taxe.”</p><p class="k-my-t">Impozitul îl datorezi oricum. Înregistrarea e partea care lucrează pentru tine.</p><p class="k-my-c">Un contract înregistrat, dar scris prost, nu te ajută exact când ai nevoie de el.</p><p class="k-my-k"><b>În kit:</b> contractul cu clauzele care contează și declarația unică explicată pas cu pas.</p></article>
+    <article class="k-my"><p class="k-my-m">„La ANAF îmi iau doar taxe.”</p><p class="k-my-t">Impozitul îl datorezi oricum. Înregistrarea e partea care lucrează pentru tine.</p><p class="k-my-c">Un contract înregistrat, dar scris prost, nu te ajută exact când ai nevoie de el.</p><p class="k-my-k"><b>În kit:</b> contractul cu clauzele care contează și pașii ANAF, de la înregistrare la declarația anuală. Explicați pe larg, gratuit, în ghidul de mai jos.</p></article>
     <article class="k-my"><p class="k-my-m">„Schimb yala și gata.”</p><p class="k-my-t">Așa ajungi tu cu dosar penal, nu el.</p><p class="k-my-c">Când nu plătește, nervii te împing exact spre greșelile care îl ajută pe el.</p><p class="k-my-k"><b>În kit:</b> ce ai voie să faci, legal, în fiecare etapă. Și ce nu faci niciodată.</p></article>
     <article class="k-my"><p class="k-my-m">„Garanția nu acoperă nimic.”</p><p class="k-my-t">Acoperă, dacă poți dovedi paguba.</p><p class="k-my-c">Fără inventar cu poze la intrare, la ieșire e cuvântul tău contra cuvântului lui.</p><p class="k-my-k"><b>În kit:</b> inventarul cu poze, 33 de exemple de uzură normală și daună, plus polița chiriașului pentru daunele mari.</p></article>
     <article class="k-my"><p class="k-my-m">„Cu contract la ANAF, recuperez tot ce îmi datorează.”</p><p class="k-my-t">Contractul înregistrat te ajută la chirie. La facturi și întreținere, nu automat.</p><p class="k-my-c">Chiriașul pleacă, facturile vin după el, iar dacă sunt pe numele tău, le plătești tu.</p><p class="k-my-k"><b>În kit:</b> clauza pentru facturile de după plecare, anexa cu cine plătește ce la întreținere și actele de la final, cu dovada că utilitățile sunt achitate.</p></article>
@@ -1232,7 +1278,7 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
   <div class="k-qacc k-myacc">
     <details><summary>„Dacă nu plătește, banii sunt pierduți.”</summary><p class="k-my-t">Nu sunt. Există o cale să-i recuperezi fără proces.</p><p class="k-my-c">Merge doar dacă contractul e scris și înregistrat corect, iar scrisorile pleacă la timp, în ordinea bună. O zi ratată și o iei de la capăt.</p><p class="k-my-k"><b>În kit:</b> contractul care îți deschide calea asta, scrisorile gata de trimis și calendarul pe zile.</p></details>
     <details><summary>„Ca să-l scot, mă judec ani de zile.”</summary><p class="k-my-t">Nu mereu. În multe cazuri se poate fără proces.</p><p class="k-my-c">Diferența dintre câteva luni și câțiva ani stă în ce ai semnat la început și în ce trimiți la momentul potrivit. Iarna, de regulă, nu se evacuează.</p><p class="k-my-k"><b>În kit:</b> contractul validat de avocată, scrisoarea pentru sfârșitul contractului cu ziua în care o trimiți și pașii dacă tot nu pleacă.</p></details>
-    <details><summary>„La ANAF îmi iau doar taxe.”</summary><p class="k-my-t">Impozitul îl datorezi oricum. Înregistrarea e partea care lucrează pentru tine.</p><p class="k-my-c">Un contract înregistrat, dar scris prost, nu te ajută exact când ai nevoie de el.</p><p class="k-my-k"><b>În kit:</b> contractul cu clauzele care contează și declarația unică explicată pas cu pas.</p></details>
+    <details><summary>„La ANAF îmi iau doar taxe.”</summary><p class="k-my-t">Impozitul îl datorezi oricum. Înregistrarea e partea care lucrează pentru tine.</p><p class="k-my-c">Un contract înregistrat, dar scris prost, nu te ajută exact când ai nevoie de el.</p><p class="k-my-k"><b>În kit:</b> contractul cu clauzele care contează și pașii ANAF, de la înregistrare la declarația anuală. Explicați pe larg, gratuit, în ghidul de mai jos.</p></details>
     <details><summary>„Schimb yala și gata.”</summary><p class="k-my-t">Așa ajungi tu cu dosar penal, nu el.</p><p class="k-my-c">Când nu plătește, nervii te împing exact spre greșelile care îl ajută pe el.</p><p class="k-my-k"><b>În kit:</b> ce ai voie să faci, legal, în fiecare etapă. Și ce nu faci niciodată.</p></details>
     <details><summary>„Garanția nu acoperă nimic.”</summary><p class="k-my-t">Acoperă, dacă poți dovedi paguba.</p><p class="k-my-c">Fără inventar cu poze la intrare, la ieșire e cuvântul tău contra cuvântului lui.</p><p class="k-my-k"><b>În kit:</b> inventarul cu poze, 33 de exemple de uzură normală și daună, plus polița chiriașului pentru daunele mari.</p></details>
     <details><summary>„Cu contract la ANAF, recuperez tot ce îmi datorează.”</summary><p class="k-my-t">Contractul înregistrat te ajută la chirie. La facturi și întreținere, nu automat.</p><p class="k-my-c">Chiriașul pleacă, facturile vin după el, iar dacă sunt pe numele tău, le plătești tu.</p><p class="k-my-k"><b>În kit:</b> clauza pentru facturile de după plecare, anexa cu cine plătește ce la întreținere și actele de la final, cu dovada că utilitățile sunt achitate.</p></details>
@@ -1339,18 +1385,25 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
     </article>
   </div>
   <p class="k-plan-note">Dosarul tipărit, gata de folosit: <b>+150 lei</b> (aprox. 30 €). Dacă amenajezi cu noi, kitul e inclus în <a href="/#packages">pachet</a>.</p>
+  <a class="k-free" href="#ghiduri" data-k-open>
+    <span class="k-free-img" aria-hidden="true"><img src="/images/rental-kit/gratuit-chiria-anaf-coperta.webp" width="1076" height="1523" loading="lazy" alt=""><img src="/images/rental-kit/gratuit-13-greseli-coperta.webp" width="1076" height="1523" loading="lazy" alt=""></span>
+    <span class="k-free-t"><span>Încă nu ești sigur?</span> <b>Începe cu ghidurile gratuite</b></span>
+    <svg class="k-free-a" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
 </div></section>
 
 <!-- GHIDURI GRATUITE -->
 <section id="ghiduri" class="sec k-fade" aria-labelledby="k-ghiduri"><div class="wrap k-mag">
   <div class="k-fan">
-    <img src="/images/rental-kit/gratuit-10-greseli.webp" width="1076" height="1520" loading="lazy" alt="Ghidul gratuit: 10 greșeli în contractul de închiriere, coperta" class="paper" style="right:0;top:6%;transform:rotate(6deg)">
-    <img src="/images/rental-kit/gratuit-7-greseli-1.webp" width="1076" height="1520" loading="lazy" alt="Ghidul gratuit: 7 greșeli care îi costă bani pe proprietari, prima pagină" class="paper" style="left:0;top:0;transform:rotate(-3deg)">
+    <img src="/images/rental-kit/gratuit-13-greseli-2.webp" width="1076" height="1523" loading="lazy" data-lb="1" data-cap="13 greșeli care te costă bani ca proprietar · pagina 2" alt="Ghidul gratuit 13 greșeli care te costă bani ca proprietar: pagina 2, previzualizare" class="paper" style="left:0;top:2%;width:58%;transform:rotate(-9deg)">
+    <img src="/images/rental-kit/gratuit-chiria-anaf-2.webp" width="1076" height="1523" loading="lazy" data-lb="3" data-cap="Chiria la ANAF, mai simplu decât crezi · pagina 2" alt="Ghidul gratuit Chiria la ANAF, mai simplu decât crezi: pagina 2, previzualizare" class="paper" style="right:0;top:24%;width:58%;transform:rotate(10deg)">
+    <img src="/images/rental-kit/gratuit-13-greseli-coperta.webp" width="1076" height="1523" loading="lazy" data-lb="0" data-cap="13 greșeli care te costă bani ca proprietar · coperta" alt="Ghidul gratuit 13 greșeli care te costă bani ca proprietar: coperta" class="paper" style="left:0;top:2%;width:58%;transform:rotate(-3deg)">
+    <img src="/images/rental-kit/gratuit-chiria-anaf-coperta.webp" width="1076" height="1523" loading="lazy" data-lb="2" data-cap="Chiria la ANAF, mai simplu decât crezi · coperta" alt="Ghidul gratuit Chiria la ANAF, mai simplu decât crezi: coperta" class="paper" style="right:0;top:24%;width:58%;transform:rotate(4deg)">
   </div>
   <div>
     <div class="eyebrow ebd"><i class="k-dot" aria-hidden="true"></i>Încă nu ești sigur?</div>
-    <h2 id="k-ghiduri" class="h2">Începe cu cele două ghiduri gratuite.</h2>
-    <p style="color:#5E5348;margin:16px 0 0;max-width:46ch">„7 greșeli care îi costă bani pe proprietari” și „10 greșeli în contractul de închiriere”: ce spune legea, ce te costă și clauzele care te protejează. Ți le trimitem pe email, pe amândouă.</p>
+    <h2 id="k-ghiduri" class="h2">Începe cu ghidurile gratuite.</h2>
+    <p style="color:#5E5348;margin:16px 0 0;max-width:46ch">„13 greșeli care te costă bani ca proprietar”: contractul, predarea cheilor și ce faci cât timp e închiriat. Plus „Chiria la ANAF, mai simplu decât crezi”: cum înregistrezi contractul și cum declari chiria, pas cu pas. Ți le trimitem pe email, pe amândouă.</p>
     <form class="k-form" data-k-guide>
       <label class="k-sr" for="k-em">Adresa de email</label>
       <input id="k-em" type="email" name="email" required placeholder="adresa ta de email" autocomplete="email">
@@ -1394,21 +1447,21 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
   <div class="k-lb-bar"><button type="button" class="k-lb-nav k-lb-p" aria-label="Pagina anterioară"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><span class="k-lb-n-of" id="k-lb-pos" aria-live="polite"></span><button type="button" class="k-lb-nav k-lb-n" aria-label="Pagina următoare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
 </div>
 
-<!-- Fereastra cu ghidurile gratuite: apare o singură dată, la 20 s sau după 40% din pagină -->
+<!-- Fereastra cu ghidurile gratuite: se deschide din linkul de la prețuri; singură, o dată: la ieșire (calculator) sau când omul urcă înapoi de la prețuri fără să cumpere -->
 <div class="k-popov" id="k-popov" hidden></div>
 <aside class="k-pop" id="k-pop" role="dialog" aria-modal="true" aria-labelledby="k-pop-t" hidden>
   <button type="button" class="x" id="k-pop-x" aria-label="Închide">×</button>
   <div class="k-popart" aria-hidden="true">
-    <img src="/images/rental-kit/gratuit-7-greseli-2.webp" alt="" loading="lazy" style="left:26%;top:9%;transform:rotate(7deg)">
-    <img src="/images/rental-kit/gratuit-10-greseli.webp" alt="" loading="lazy" style="left:22%;top:12%;transform:rotate(3deg)">
-    <img src="/images/rental-kit/gratuit-7-greseli-1.webp" alt="" loading="lazy" style="left:14%;top:15%;transform:rotate(-4deg)">
+    <img src="/images/rental-kit/gratuit-chiria-anaf-2.webp" alt="" loading="lazy" style="left:26%;top:9%;transform:rotate(7deg)">
+    <img src="/images/rental-kit/gratuit-chiria-anaf-coperta.webp" alt="" loading="lazy" style="left:22%;top:12%;transform:rotate(3deg)">
+    <img src="/images/rental-kit/gratuit-13-greseli-coperta.webp" alt="" loading="lazy" style="left:14%;top:15%;transform:rotate(-4deg)">
   </div>
   <div class="k-popbody">
-    <div style="font-size:14px;letter-spacing:.06em;color:#776B60">2 ghiduri gratuite · PDF</div>
-    <h3 id="k-pop-t">Cele 17 greșeli care îi costă bani pe proprietari.</h3>
+    <div style="font-size:14px;letter-spacing:.06em;color:#776B60">Verificat de avocat</div>
+    <h3 id="k-pop-t">Cele 13 greșeli care te costă bani ca proprietar. Și chiria la ANAF, mai simplu decât crezi.</h3>
     <ul>
-      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C77936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b style="font-weight:500">7 greșeli care îi costă bani pe proprietari</b>: ce spune legea și ce te costă</span></li>
-      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C77936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b style="font-weight:500">10 greșeli în contract</b>, cu clauze-model și checklist înainte de semnare</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C77936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b style="font-weight:500">13 greșeli care te costă bani ca proprietar</b>: ce spune legea și cât te costă fiecare</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C77936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b style="font-weight:500">Chiria la ANAF, mai simplu decât crezi</b>: cum înregistrezi contractul și cum declari chiria, pas cu pas</span></li>
       <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C77936" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Le primești imediat pe email, gratuit</span></li>
     </ul>
     <form data-k-guide>
@@ -1462,7 +1515,7 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
 
   /* pagina mărită: atingi o pagină și o vezi întreagă, cu fundalul întunecat și blurat */
   var lb=document.getElementById('k-lb'),lbi=document.getElementById('k-lb-img'),lbc=document.getElementById('k-lb-cap'),grp=[],gi=0,lbLast=null;
-  function lbShow(){var it=grp[gi];lbi.src=it.src;lbi.alt=it.alt;lbc.textContent=it.cap||'';lb.classList.toggle('k-lb-one',grp.length<2);document.getElementById('k-lb-pos').textContent=(gi+1)+' / '+grp.length}
+  function lbShow(){var it=grp[gi];lbi.src=it.src;lbi.alt=(window.ruTr||String)(it.alt);lbc.textContent=(window.ruTr||String)(it.cap||'');lb.classList.toggle('k-lb-one',grp.length<2);document.getElementById('k-lb-pos').textContent=(gi+1)+' / '+grp.length}
   function lbOpen(list,i,from){grp=list;gi=i;lbLast=from||null;lbShow();lb.hidden=false;document.documentElement.style.overflow='hidden';document.documentElement.classList.add('k-lb-open');lb.querySelector('.k-lb-x').focus({preventScroll:true})}
   function lbClose(){lb.hidden=true;document.documentElement.style.overflow='';document.documentElement.classList.remove('k-lb-open');if(lbLast&&lbLast.focus)lbLast.focus({preventScroll:true})}
   function lbGo(d){if(grp.length<2)return;gi=(gi+d+grp.length)%grp.length;lbShow()}
@@ -1490,20 +1543,47 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
     im.style.cursor='zoom-in';im.addEventListener('click',function(){lbOpen(hlist,i,null)});
   });
 
-  /* fereastra cu ghidurile: o singură dată, la 20 s sau la 40% din pagină; nu apare dacă omul a ajuns deja la ghiduri sau a lăsat emailul */
-  var pop=document.getElementById('k-pop'),ov=document.getElementById('k-popov'),mag=document.getElementById('ghiduri'),last=null,shown=false,t;
-  function seen(){try{return localStorage.getItem('rk-ghiduri')}catch(e){return null}}
+  /* ghidurile gratuite: le atingi și le vezi mari, ca paginile din kit */
+  var fimg=[].slice.call(document.querySelectorAll('#ghiduri .k-fan img')).sort(function(a,b){return a.getAttribute('data-lb')-b.getAttribute('data-lb')});
+  var flist=fimg.map(function(im){return{src:im.getAttribute('src'),alt:im.alt,cap:'Gratuit · '+im.getAttribute('data-cap')}});
+  fimg.forEach(function(im,i){im.setAttribute('role','button');im.tabIndex=0;im.setAttribute('aria-label','Mărește: '+flist[i].cap);
+    im.addEventListener('click',function(){lbOpen(flist,i,im)});
+    im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();lbOpen(flist,i,im)}})});
+
+  /* fereastra cu ghidurile
+     - din butonul „Încă nu ești sigur?” de la prețuri: se deschide oricând;
+     - singură: o dată la fiecare intrare pe pagină, până când omul își lasă emailul (după aceea nu mai apare deloc).
+       Închisă = nu mai apare până la următoarea intrare pe pagină.
+       Pornește după ce a citit primele două secțiuni (hero + mituri): când ajunge la „Ce primești”, dar nu mai devreme de 15 s;
+       dacă stă sus fără să deruleze, la 30 s; pe calculator și când duce mouse-ul spre ieșire (după 10 s);
+     - nu apare singură dacă secțiunea cu ghiduri e deja pe ecran sau dacă a apăsat „Cumpără”. */
+  var pop=document.getElementById('k-pop'),ov=document.getElementById('k-popov'),mag=document.getElementById('ghiduri'),sec2=document.getElementById('pagini'),last=null,shown=false,buy=false;
+  function seen(){try{return localStorage.getItem('rk-ghiduri')==='trimis'}catch(e){return false}}
   function mark(v){try{localStorage.setItem('rk-ghiduri',v)}catch(e){}}
-  function open(){
-    if(shown||seen())return;
-    var r=mag.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0)return;
+  function open(force){
+    if(!pop.hidden)return;
+    if(!force){
+      if(shown||buy||seen()||!document.getElementById('k-lb').hidden)return;
+      var r=mag.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0)return;
+    }
     shown=true;last=document.activeElement;pop.hidden=false;ov.hidden=false;
-    clearTimeout(t);window.removeEventListener('scroll',onScroll);
-    setTimeout(function(){var i=document.getElementById('k-pop-em');if(i)i.focus({preventScroll:true})},60);
+    document.documentElement.style.overflow='hidden';document.documentElement.classList.add('k-pop-open');
+    setTimeout(function(){var i=document.getElementById('k-pop-em');if(i&&window.matchMedia('(hover:hover)').matches)i.focus({preventScroll:true})},60);
+    try{gtag('event','rk_ghiduri_pop',{trigger:force?'click':'auto'})}catch(err){}
   }
-  function close(){pop.hidden=true;ov.hidden=true;mark('inchis');if(last&&last.focus)last.focus()}
-  function onScroll(){var max=document.documentElement.scrollHeight-window.innerHeight;if(max>0&&window.scrollY/max>=.4)open()}
-  if(!seen()){t=setTimeout(open,20000);window.addEventListener('scroll',onScroll,{passive:true})}
+  function close(){pop.hidden=true;ov.hidden=true;document.documentElement.style.overflow='';document.documentElement.classList.remove('k-pop-open');if(last&&last.focus)last.focus({preventScroll:true})}
+  [].forEach.call(document.querySelectorAll('[data-k-open]'),function(a){a.addEventListener('click',function(e){e.preventDefault();open(true)})});
+  [].forEach.call(document.querySelectorAll('.k-plan-btn'),function(b){b.addEventListener('click',function(){buy=true})});
+  var t0=Date.now(),MIN=15000;
+  if(!seen()){
+    document.addEventListener('mouseleave',function(e){if(e.clientY<=15&&Date.now()-t0>10000&&window.innerWidth>=768)open(false)});
+    setTimeout(function(){open(false)},30000);
+    if('IntersectionObserver' in window&&sec2){
+      var io2=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io2.disconnect();
+        setTimeout(function(){open(false)},Math.max(1500,MIN-(Date.now()-t0)))},{threshold:0});
+      io2.observe(sec2);
+    }
+  }
   document.getElementById('k-pop-x').addEventListener('click',close);
   ov.addEventListener('click',close);
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden)close()});
@@ -1514,7 +1594,7 @@ html.k-lb-open .wa-float,html.k-lb-open #btt{opacity:0!important;pointer-events:
       e.preventDefault();
       mark('trimis');
       var m=f.parentNode.querySelector('.k-msg');if(!m){m=document.createElement('p');m.className='k-msg';m.setAttribute('role','status');f.after(m)}
-      m.textContent='Mulțumim! Trimiterea automată a ghidurilor se activează în curând.';
+      m.textContent=(window.ruTr||String)('Mulțumim! Trimiterea automată a ghidurilor se activează în curând.');
       try{gtag('event','rk_ghiduri_email')}catch(err){}
     });
   });
@@ -1910,7 +1990,7 @@ if(!localStorage.getItem('cookieConsent')){
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261211';
+    var s=document.createElement('script'); s.src='lang.js?v=20261213a';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }
