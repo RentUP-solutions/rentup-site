@@ -1409,7 +1409,7 @@ html.k-lb-open .wa-float,html.k-lb-open #btt,html.k-lb-open .k-buybar,html.k-pop
       <input id="k-em" type="email" name="email" required placeholder="adresa ta de email" autocomplete="email">
       <button type="submit" class="kbtn">Trimite-mi ghidurile</button>
     </form>
-    <p class="ref" style="margin:12px 0 0">Îți scriem doar despre închiriere. Te dezabonezi cu un clic. Detalii în <a href="/confidentialitate" style="text-decoration:underline">Politica de confidențialitate</a>.</p>
+    <p class="ref" style="margin:12px 0 0">Primești și newsletterul nostru, doar despre închiriere. Te dezabonezi cu un clic. Detalii în <a href="/confidentialitate" style="text-decoration:underline">Politica de confidențialitate</a>.</p>
   </div>
 </div></section>
 
@@ -1469,7 +1469,7 @@ html.k-lb-open .wa-float,html.k-lb-open #btt,html.k-lb-open .k-buybar,html.k-pop
       <input id="k-pop-em" type="email" name="email" required placeholder="Emailul tău" autocomplete="email">
       <button type="submit" class="kbtn">Trimite-mi ghidurile acum</button>
     </form>
-    <p style="font-size:11px;color:#776B60;text-align:center;margin:12px 0 0">Fără spam. Te dezabonezi cu un clic.</p>
+    <p style="font-size:11px;color:#776B60;text-align:center;margin:12px 0 0">Primești și newsletterul nostru, doar despre închiriere. Te dezabonezi cu un clic.</p>
   </div>
 </aside>
 
@@ -1588,14 +1588,27 @@ html.k-lb-open .wa-float,html.k-lb-open #btt,html.k-lb-open .k-buybar,html.k-pop
   ov.addEventListener('click',close);
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden)close()});
 
-  /* formularele pentru ghiduri: se conectează la serviciul de email când e ales (Brevo / MailerLite) */
+  /* formularele pentru ghiduri: trimit adresa la formularul Brevo „Ghiduri gratuite – rental-kit”
+     (lista „Ghiduri gratuite”; Brevo trimite singur mailul cu cele 2 PDF-uri din /ghiduri/) */
+  var BREVO='https://493208aa.sibforms.com/serve/MUIFAOKk8Bh6NI-hJa6YOHHsumP1e9zIC8Hv_WXqLRxa_uJ3MtQToMQWLhtECUyB6LxgAoR7VbUaGdbEMsaW9IyPwcRg1jTr5MB2dWU55ntXmX82VQIlK2qVJdbIyt4E8eKuq4rbN_OBexVgowp3N6ivHGq0R7Ccn210Os29MHzGffdEGEON8y_oq6KRD1UyDIPexIP0mHU1TAU7pQ==';
   [].forEach.call(document.querySelectorAll('[data-k-guide]'),function(f){
     f.addEventListener('submit',function(e){
       e.preventDefault();
-      mark('trimis');
+      var tr=window.ruTr||String, b=f.querySelector('button'), em=f.querySelector('input[type=email]');
       var m=f.parentNode.querySelector('.k-msg');if(!m){m=document.createElement('p');m.className='k-msg';m.setAttribute('role','status');f.after(m)}
-      m.textContent=(window.ruTr||String)('Mulțumim! Trimiterea automată a ghidurilor se activează în curând.');
-      try{gtag('event','rk_ghiduri_email')}catch(err){}
+      if(b.disabled)return;
+      b.disabled=true;m.style.color='';m.textContent=tr('Se trimite…');
+      var d=new FormData();d.append('EMAIL',em.value.trim());d.append('email_address_check','');d.append('locale','en');
+      fetch(BREVO+'?isAjax=1',{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){
+        if(!j||!j.success)throw 0;
+        mark('trimis');
+        m.textContent=tr('Gata! Ți-am trimis ghidurile pe email. Dacă nu le vezi în câteva minute, uită-te și în Spam sau Promoții.');
+        f.reset();
+        try{gtag('event','rk_ghiduri_email')}catch(err){}
+      }).catch(function(){
+        m.style.color='#A33B2B';
+        m.textContent=tr('Nu am reușit să te înscriem. Încearcă din nou peste câteva minute.');
+      }).then(function(){b.disabled=false});
     });
   });
 })();
@@ -1990,7 +2003,7 @@ if(!localStorage.getItem('cookieConsent')){
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261213a';
+    var s=document.createElement('script'); s.src='lang.js?v=20261213c';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }

@@ -176,7 +176,7 @@ a{color:var(--brand);text-decoration:none}
 <div class="container" id="main-content">
   <div class="page-tag">Legal</div>
   <h1>Politică de Confidențialitate</h1>
-  <p class="update">Ultima actualizare: noiembrie 2026</p>
+  <p class="update">Ultima actualizare: decembrie 2026</p>
 
   <p>Wirtual Design &amp; Architecture SRL, cu sediul în Clinceni, Ilfov, CUI 44170236, J23/2626/2021 („noi", „RentUP"), operează website-ul <a href="https://www.rentup.solutions">www.rentup.solutions</a>. Această politică descrie ce date personale colectăm, de ce le colectăm, cum le protejăm și care sunt drepturile tale, în conformitate cu Regulamentul (UE) 2016/679 (GDPR) și legislația română în vigoare.</p>
   <p>Nu avem obligația legală de a desemna un responsabil cu protecția datelor (DPO). Pentru orice întrebare privind prelucrarea datelor tale, ne poți contacta direct la adresa de mai jos.</p>
@@ -188,6 +188,7 @@ a{color:var(--brand);text-decoration:none}
   <p>Colectăm date personale pe care ni le furnizezi direct, prin:</p>
   <ul>
     <li>Formularele de pe site: cererea pentru Raportul de Rentabilitate, cererea pentru Staging Virtual (nume, email, telefon opțional, detalii despre apartament)</li>
+    <li>Formularul pentru ghidurile gratuite de pe pagina Rental Kit (doar adresa de email)</li>
     <li>Contactul direct prin WhatsApp (+40 741 176 865)</li>
     <li>Contactul prin email (hello@rentup.solutions)</li>
     <li>Semnarea și executarea unui Contract (date de identificare, date despre proprietate, date de facturare)</li>
@@ -219,8 +220,12 @@ a{color:var(--brand);text-decoration:none}
       <td>Executarea unui contract (art. 6 alin. 1 lit. b)</td>
     </tr>
     <tr>
+      <td>Trimiterea ghidurilor gratuite pe care le ceri pe pagina Rental Kit</td>
+      <td>Executarea solicitării tale (art. 6 alin. 1 lit. b)</td>
+    </tr>
+    <tr>
       <td>Trimiterea de comunicări de marketing (newsletter, oferte)</td>
-      <td>Consimțământ explicit (art. 6 alin. 1 lit. a)</td>
+      <td>Consimțământ (art. 6 alin. 1 lit. a), dat când trimiți formularul pentru ghidurile gratuite, sub care scrie că primești și newsletterul</td>
     </tr>
     <tr>
       <td>Analiza traficului pe site, măsurarea campaniilor de publicitate și înțelegerea modului în care sunt folosite paginile (Google Analytics, Google Ads, Microsoft Clarity)</td>
@@ -291,6 +296,10 @@ a{color:var(--brand);text-decoration:none}
     <tr>
       <td>Formspree Inc.</td>
       <td>Transmiterea către noi a datelor din formularul pentru Staging Virtual</td>
+    </tr>
+    <tr>
+      <td>Brevo</td>
+      <td>Trimiterea ghidurilor gratuite cerute pe pagina Rental Kit și a newsletterului, pe baza adresei de email lăsate în formular</td>
     </tr>
     <tr>
       <td>Google LLC / Google Ireland Ltd.</td>
@@ -377,7 +386,7 @@ a{color:var(--brand);text-decoration:none}
   <p>În eventualitatea unui incident de securitate care îți afectează datele, te vom notifica în termenele prevăzute de GDPR (72 de ore față de autoritatea de supraveghere, respectiv fără întârzieri nejustificate față de tine, dacă riscul este ridicat).</p>
 
   <h2>9. Marketing</h2>
-  <p>Îți vom trimite comunicări de marketing (newsletter, oferte, noutăți) doar dacă ți-ai exprimat consimțământul explicit în acest sens. Te poți dezabona oricând, gratuit, prin link-ul de dezabonare din orice e-mail sau prin solicitare directă la <a href="mailto:hello@rentup.solutions">hello@rentup.solutions</a>.</p>
+  <p>Când ceri ghidurile gratuite pe pagina Rental Kit, te abonăm și la newsletterul nostru, despre închiriere. Asta scrie chiar sub formular, înainte să-l trimiți. Dacă vrei doar ghidurile, te poți dezabona din primul email: ghidurile rămân la tine. În afară de acest formular, îți trimitem comunicări de marketing (newsletter, oferte, noutăți) doar dacă ne-ai cerut asta. Te poți dezabona oricând, gratuit, prin link-ul de dezabonare din orice e-mail sau prin solicitare directă la <a href="mailto:hello@rentup.solutions">hello@rentup.solutions</a>.</p>
   <p>Dezabonarea de la marketing nu afectează prelucrarea datelor necesare pentru executarea unui Contract existent.</p>
 
   <h2>10. Utilizarea proiectelor în portofoliu</h2>
@@ -498,7 +507,7 @@ if(!localStorage.getItem('cookieConsent')){
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261213a';
+    var s=document.createElement('script'); s.src='lang.js?v=20261213c';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }
