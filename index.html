@@ -1917,7 +1917,7 @@ html.rk-lb-open .wa-float,html.rk-lb-open #btt{opacity:0!important;pointer-event
   <div class="rkt-fan">
     <a href="/rental-kit" aria-label="Vezi paginile din Rental Kit"><img src="images/rental-kit/ghid-legea-pe-intelesul-tuturor-fara-eticheta.webp" alt="" width="1076" height="1520" loading="lazy" decoding="async" class="f1"></a>
     <a href="/rental-kit" aria-label="Vezi paginile din Rental Kit"><img src="images/rental-kit/ghid-proprietar-fara-eticheta.webp" alt="" width="1076" height="1520" loading="lazy" decoding="async" class="f2"></a>
-    <img role="button" tabindex="0" src="images/rental-kit/ghid-neplata-fara-eticheta.webp" alt="Pagină din ghidul proprietarului: pașii la neplata chiriei" width="1076" height="1520" loading="lazy" decoding="async" class="f3">
+    <img role="button" tabindex="0" src="images/rental-kit/ghid-neplata-fara-eticheta.webp" alt="Pagină din ghidul pentru chiriași dificili: pașii la neplata chiriei" width="1076" height="1520" loading="lazy" decoding="async" class="f3">
     <a href="/rental-kit" aria-label="Vezi paginile din Rental Kit"><img src="images/rental-kit/contract-inventar-fara-eticheta.webp" alt="" width="1076" height="1520" loading="lazy" decoding="async" class="f4"></a>
     <a href="/rental-kit" aria-label="Vezi paginile din Rental Kit"><img src="images/rental-kit/cum-folosesti-kitul-fara-eticheta.webp" alt="" width="1076" height="1520" loading="lazy" decoding="async" class="f5"></a>
   </div>
@@ -2316,8 +2316,8 @@ html.rk-lb-open .wa-float,html.rk-lb-open #btt{opacity:0!important;pointer-event
 <!-- Rental Kit: pagina principală din evantai, mărită -->
 <div class="rk-lb" id="rk-lb" role="dialog" aria-modal="true" aria-label="Pagină din Rental Kit" hidden>
   <button type="button" class="rk-lb-x" aria-label="Închide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <img src="images/rental-kit/ghid-neplata-stampila.webp" alt="Pagină din ghidul proprietarului: neplata utilităților și pașii la neplata chiriei" width="1076" height="1520" loading="lazy" decoding="async">
-  <p>Ghidul proprietarului · <a href="/rental-kit">Vezi tot Rental Kit-ul</a></p>
+  <img src="images/rental-kit/ghid-neplata-stampila.webp" alt="Pagină din ghidul pentru chiriași dificili: neplata utilităților și pașii la neplata chiriei" width="1076" height="1520" loading="lazy" decoding="async">
+  <p>Chiriași dificili · <a href="/rental-kit">Vezi tot Rental Kit-ul</a></p>
 </div>
 <script>
 /* evantaiul Rental Kit: pagina principală se mărește la atingere / clic; celelalte duc la pagina kitului */
@@ -2356,7 +2356,7 @@ html.rk-lb-open .wa-float,html.rk-lb-open #btt{opacity:0!important;pointer-event
   var state=0, pending=false;
   function load(){
     if(state) return; state=1;
-    var s=document.createElement('script'); s.src='lang.js?v=20261214e';
+    var s=document.createElement('script'); s.src='lang.js?v=20261214h';
     s.onload=function(){ state=2; if(pending){ pending=false; window.toggleLang(); } };
     document.body.appendChild(s);
   }
