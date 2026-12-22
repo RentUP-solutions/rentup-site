@@ -21,6 +21,8 @@
       'body:is(.fl-hide,.fl-foot,.fl-dark,.cx-peek-on,.fl-hero) .wa-float{transform:translateX(calc(-100% - 40px))!important;pointer-events:none;transition:transform 440ms cubic-bezier(0.45,0,0.2,1),box-shadow 400ms ease!important}'+
       'body:is(.fl-hide,.fl-foot,.fl-dark,.cx-peek-on,.fl-top) #btt{transform:translateX(calc(100% + 40px))!important;pointer-events:none;transition:transform 440ms cubic-bezier(0.45,0,0.2,1),box-shadow 400ms ease!important}'+
     '}'+
+    /* cât e deschis bannerul de cookie-uri, nimic plutitor nu stă peste „Refuz” / „Accept” */
+    'html.fl-cookie :is(.wa-float,#btt,.k-buybar){opacity:0!important;visibility:hidden!important;pointer-events:none!important}'+
     '@media(prefers-reduced-motion:reduce){.wa-float,#btt{transition:none!important}}';
   document.head.appendChild(st);
   function watchFoot(){
@@ -62,7 +64,15 @@
       document.body.classList.toggle('fl-hero', e.isIntersecting||e.boundingClientRect.top>0);
     }).observe(t);
   }
-  function watchAll(){watchFoot();watchDark();watchHero()}
+  /* bannerul de cookie-uri se deschide și se închide din style.display (la prima vizită, „Setări cookie” din footer) */
+  function watchCookie(){
+    var b=document.getElementById('cookie-banner');
+    if(!b) return;
+    function set(){document.documentElement.classList.toggle('fl-cookie',b.style.display!=='none')}
+    set();
+    new MutationObserver(set).observe(b,{attributes:true,attributeFilter:['style']});
+  }
+  function watchAll(){watchCookie();watchFoot();watchDark();watchHero()}
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',watchAll); else watchAll();
   /* poziția de start o citim la primul scroll, nu la încărcare (evită un layout forțat) */
   var lastY=null,idle;
